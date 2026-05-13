@@ -17,6 +17,10 @@ execute:
 
 # Setup
 
+```{r}
+system("quarto -V")
+```
+
 
 ```{r}
 #| label: setup
